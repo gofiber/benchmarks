@@ -18,6 +18,44 @@
       },
       {
         "id": "main",
+        "version": "v3.8.1-0.20261227200953-1c2b4db1cdb7",
+        "fasthttp": "v1.84.0"
+      },
+      {
+        "id": "main-fasthttp",
+        "version": "v3.8.1-0.20261227200953-1c2b4db1cdb7",
+        "fasthttp": "v1.85.1-0.20261228055543-4a0c599e7da1"
+      }
+    ],
+    "go": "go1.27.5",
+    "cpu": "Intel(R) Xeon(R) Processor",
+    "date": "2026-12-28T08:36:04Z",
+    "rounds": 10,
+    "layouts": 5,
+    "noise": 2.4,
+    "id": "52256204364",
+    "url": "https://github.com/gofiber/benchmarks/actions/runs/52256204364",
+    "sha": "016472624ead825449f6fd48b8173b0811f7555b"
+  },
+  {
+    "targets": [
+      {
+        "id": "v2",
+        "version": "v2.52.16",
+        "fasthttp": "v1.51.0"
+      },
+      {
+        "id": "v3.0.0",
+        "version": "v3.0.0",
+        "fasthttp": "v1.69.0"
+      },
+      {
+        "id": "v3",
+        "version": "v3.8.0",
+        "fasthttp": "v1.83.0"
+      },
+      {
+        "id": "main",
         "version": "v3.8.1-0.20261223103934-080348a7a74a",
         "fasthttp": "v1.84.0"
       },
